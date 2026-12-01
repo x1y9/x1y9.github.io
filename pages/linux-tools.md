@@ -4,10 +4,13 @@ title: Linux工具箱
 layout: page
 order: 1
 ---
-
+## 操作系统
+* Debian 13非常适合做vps系统，内存、硬盘占用都较低。
+  
 ## 终端
 * 记得用vim代替vi，vi很容易方向键乱码。
-* 用tmux代替screen，通过 echo "set -g mouse on" >> ~/.tmux.conf 配置tmux支持鼠标滚屏。
+* 网络较卡时，用mosh代替ssh，mosh专为丢包网络设计。
+* 用tmux代替screen，尤其是用mosh后，tmux自动的缓冲浏览模式(Ctrl-B/PgUp)非常好用。
   
 ## 网络
 
@@ -19,3 +22,10 @@ sudo modprobe tcp_bbr
 sudo sysctl -w net.core.default_qdisc=fq
 sudo sysctl -w net.ipv4.tcp_congestion_control=bbr
 ```
+* 三网线路测试 `curl https://raw.githubusercontent.com/zhanghanyun/backtrace/main/install.sh -sSf | sh`
+
+## Web Server
+* 考虑Https的支持，Caddy比Nginx方便太多，解决了证书自动续签的问题，而且配置文件也简单。
+  
+## Java
+* [adoptium](https://adoptium.net/temurin/releases) 维护了一份旧java版本，对于很多官方源已经升级到新版java的系统非常合适，比如java8下载后解压到/opt/jdk8即可使用，而且和系统java也不冲突。
