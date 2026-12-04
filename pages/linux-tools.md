@@ -22,6 +22,9 @@ sudo modprobe tcp_bbr
 sudo sysctl -w net.core.default_qdisc=fq
 sudo sysctl -w net.ipv4.tcp_congestion_control=bbr
 ```
+
+## 性能
+* 基本性能测试 `wget -qO- bench.sh | bash`
 * 三网线路测试 `curl https://raw.githubusercontent.com/zhanghanyun/backtrace/main/install.sh -sSf | sh`
 
 ## Web Server
