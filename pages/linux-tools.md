@@ -24,8 +24,9 @@ sudo sysctl -w net.ipv4.tcp_congestion_control=bbr
 ```
 
 ## 性能
-* 基本性能测试 `wget -qO- bench.sh | bash`
+* 基本参数测试 `wget -qO- bench.sh | bash`
 * 三网线路测试 `curl https://raw.githubusercontent.com/zhanghanyun/backtrace/main/install.sh -sSf | sh`
+* cpu性能: `sysbench cpu run`, EYPC单核可以到4000。
 
 ## Web Server
 * 考虑Https的支持，Caddy比Nginx方便太多，解决了证书自动续签的问题，而且配置文件也简单。
