@@ -9,11 +9,12 @@ order: 2
 
 ## AI
 1. [VALS](https://www.vals.ai/) AI整体评测
-2. [DeepSeek](https://www.deepseek.com/) DeepSeek AI。
-3. [ChatGPT](https://chatgpt.com/) ChatGPT。
-4. [Gemini](https://aistudio.google.com/) Google的Gemini。
-5. [OpenCode](https://opencode.ai/)) 聚合Code Agent。
-6. [Gigantic Work](https://gigantic.work/) 提供StableDiffusion等AI模型的访问。，
+2. [BenchAudit](https://benchaudit.org/) 号称剔除水分的AI评测
+3. [DeepSeek](https://www.deepseek.com/) DeepSeek AI。
+4. [ChatGPT](https://chatgpt.com/) ChatGPT。
+5. [Gemini](https://aistudio.google.com/) Google的Gemini。
+6. [OpenCode](https://opencode.ai/)) 聚合Code Agent。
+7. [Gigantic Work](https://gigantic.work/) 提供StableDiffusion等AI模型的访问。，
    
 ## 新闻
 1. [观察者](https://www.guancha.cn/)
